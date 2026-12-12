@@ -427,6 +427,31 @@ a {
     
   </div>
 
+  <!-- VYSKAKOVACIE OKNO (MODAL) SO SUB-DLAŽDICAMI -->
+<div id="submenuModal" class="modal-overlay" onclick="closeSubmenu(event)">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Fúkanie</h2>
+            <span class="close-btn" onclick="toggleSubmenu(false)">&times;</span>
+        </div>
+        
+        <!-- Tu sú pod-dlaždice -->
+        <div class="grid">
+            
+            <a href="Protokol na alkohol v.2.0.xls" target="_blank" onclick="countClick('Protokol na alkohol')" class="tile">
+                <div class="card blue">
+                    <div class="icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <div class="card-title">Protokol na alkohol</div>
+                </div>
+            </a>
+
+            <a href="Zaznam z kontroly na zistovanie pozitia alkoholu, omamnych alebo psychotropnych latok-hromadny zaznam.doc" target="_blank" onclick="countClick('Záznam z kontroly')" class="tile">
+                <div class="card green">
+                    <div class="icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <div class="card-title">Záznam z kontroly</div>
+                </div>
+            </a>
+
   <h2>📂 Všetky moduly</h2>
 
   <div class="grid">
