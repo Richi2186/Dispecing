@@ -629,13 +629,14 @@ a {
             <span class="close-btn" onclick="toggleModal('fukanieModal', false)">&times;</span>
         </div>
 
-<a href="https://docs.google.com/spreadsheets/d/1Nrdm4skGfp-zdQ0bfjj1xun29YzuQ0ArhUZzfLZd3YY/edit?gid=0#gid=0" onclick="otvorTabulku(event, this.href, 'Dychové skúšky');" class="tile">
+        <div class="grid">
+            <a href="https://docs.google.com/spreadsheets/d/1Nrdm4skGfp-zdQ0bfjj1xun29YzuQ0ArhUZzfLZd3YY/edit?gid=0#gid=0" onclick="otvorTabulku(event, this.href, 'Dychové skúšky');" class="tile">
                 <div class="card teal">
                     <div class="icon"><i class="fa-solid fa-table"></i></div>
                     <div class="card-title">Tabuľka dychové skúšky</div>
                 </div>
-      
-        <div class="grid">
+            </a>
+
             <a href="Protokol na alkohol v.2.0.xls" target="_blank" onclick="countClick('Protokol na alkohol')" class="tile">
                 <div class="card blue">
                     <div class="icon"><i class="fa-solid fa-file-excel"></i></div>
@@ -649,13 +650,17 @@ a {
                     <div class="card-title">Záznam z kontroly</div>
                 </div>
             </a>
-          <a href="prevodnik-mgl-promile.pdf" target="_blank" onclick="countClick('prevodník Mg/l > promile')" class="tile">
+
+            <a href="prevodnik-mgl-promile.pdf" target="_blank" onclick="countClick('prevodník Mg/l > promile')" class="tile">
                 <div class="card red">
-                    <div class="icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <div class="icon"><i class="fa-solid fa-file-pdf"></i></div>
                     <div class="card-title">prevodník Mg/l > promile</div>
+                </div>
+            </a>
         </div>
     </div>
 </div>
+
 
 <!-- VYSKAKOVACIE OKNO (MODAL) PRE ZIMNÚ SLUŽBU 2026/2027 -->
 <div id="zimnaSluzbaModal" class="modal-overlay" onclick="closeModal(event, 'zimnaSluzbaModal')">
